@@ -1,0 +1,15 @@
+api = 1
+
+[plugin]
+id = "open-songs"
+name = "Open Songs"
+version = "0.1.0"
+description = "Download openly licensed UltraStar Deluxe songs, complete with audio."
+homepage = "https://github.com/UltraStar-Deluxe/songs"
+
+[run.default]
+command = "uv"
+args = ["run", "--no-project", "--python", "3.12", "python", "-X", "utf8", "-B", "plugin.py"]
+
+[source]
+sorts = ["newest"]
